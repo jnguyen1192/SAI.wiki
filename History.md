@@ -10,3 +10,15 @@ This denote that the learning phase can be really long.
 
 If you want an Artificial Intelligence that will work like a human you need to take the same amount of time to teach it how it does.
 
+We will explore three main steps to understand what the project will give us at the end.
+
+The **current goal is to reach the first prototype in six months. Today, it is wednesday, September the 18th.**
+
+The first step is to create an AI that will have the less memory or a really good compression of the memory.
+
+The second step is to add to the AI the same keys that contrast between a human, an animal and a robot.
+
+The last step is to teach the SAI how it will grows, this step will of course be doing by eveyone which launch this git.
+
+The benefits of this git, is that we only need a mic and a screen to interact with the AI.
+
