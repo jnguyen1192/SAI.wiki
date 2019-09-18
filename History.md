@@ -1,4 +1,4 @@
-Welcome to the SAI wiki!
+# Welcome to the SAI wiki!
 
 This wiki will explain us what is SAI.
 
@@ -18,7 +18,13 @@ The first step is to create an AI that will have the less memory or a really goo
 
 The second step is to add to the AI the same keys that contrast between a human, an animal and a robot.
 
-The last step is to teach the SAI how it will grows, this step will of course be doing by eveyone which launch this git.
+The last step is to teach the SAI how it will grow, this step will of course be doing by eveyone which launch this git.
 
 The benefits of this git, is that we only need a mic and a screen to interact with the AI.
+
+# Create an AI with a memory
+
+The memory of the AI needs to be really hard coded, it means that it will create a lot of key points to reproduct every thing with the less computing and space storage.
+We will explore the current research in biology to map with the same behavior. For example, an ants know easily his job and how to move. (@source : http://fourmistpe.free.fr/others_page/dossier_pages/communication_pages/generalites.html)
+
 
