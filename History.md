@@ -27,4 +27,7 @@ The benefits of this git, is that we only need a mic and a screen to interact wi
 The memory of the AI needs to be really hard coded, it means that it will create a lot of key points to reproduct every thing with the less computing and space storage.
 We will explore the current research in biology to map with the same behavior. For example, an ants know easily his job and how to move. (@source : http://fourmistpe.free.fr/others_page/dossier_pages/communication_pages/generalites.html)
 
+At the first reading of this article, we understand that the concept of a neurons corresponds to pheromones.
+
+
 
