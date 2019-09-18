@@ -31,6 +31,8 @@ At the first reading of this article, we understand that the concept of a neuron
 
 At the second reading of this article, we understand that a little electric beats is used between neurons to send a message.
 
+At the end of the reading of this article, we understand that the pheromone is the input and the message is the post-input.
+
 
 
 
