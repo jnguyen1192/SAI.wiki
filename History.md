@@ -29,5 +29,9 @@ We will explore the current research in biology to map with the same behavior. F
 
 At the first reading of this article, we understand that the concept of a neurons corresponds to pheromones.
 
+At the second reading of this article, we understand that a little electric beats is used between neurons to send a message.
+
+
+
 
 
