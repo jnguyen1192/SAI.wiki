@@ -33,6 +33,8 @@ At the second reading of this article, we understand that a little electric beat
 
 At the end of the reading of this article, we understand that the pheromone is the input and the message is the post-input.
 
+To conclude, the ant can know what is its job using pheromone, we will need to implement something closer than this behavior.
+
 
 
 
