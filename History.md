@@ -35,7 +35,7 @@ At the end of the reading of this article, we understand that the pheromone is t
 
 To conclude, the ant can know what is its job using pheromone, we will need to implement something closer than this behavior.
 
+# Create an AI with a spirit
 
-
-
+In the conference Sophia Summit 2019, I discover that the next level for an IA is to build his mind. It means that it will have a vision of what it understand. We can modelize it as a black screen that we add some points to define anything we want the IA understand.
 
