@@ -37,5 +37,6 @@ To conclude, the ant can know what is its job using pheromone, we will need to i
 
 # Create an AI with a spirit
 
-In the conference Sophia Summit 2019, I discover that the next level for an IA is to build his mind. It means that it will have a vision of what it understand. We can modelize it as a black screen that we add some points to define anything we want the IA understand.
+In the conference FranceIsIA2019, I discover that the next level for an IA is to have a conscensious as "Ben".
+In the conference Sophia Summit 2019, I discover that the next level for an IA is to build his mind with a mark. It means that it will have a vision of what it understand. We can modelize it as a black screen that we add some points to define anything we want the IA understand.
 
